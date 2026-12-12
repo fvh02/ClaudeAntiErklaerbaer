@@ -15,7 +15,7 @@ With the skill, the UI has short labels and real data. Buttons use a verb and an
 Copy the folder into your skills directory:
 
 ```bash
-git clone <this-repo> ~/.claude/skills/clear-ui-copy
+git clone https://github.com/fvh02/ClaudeAntiErklaerbaer.git ~/.claude/skills/clear-ui-copy
 ```
 
 Claude Code loads it automatically when it works on UI code. You can also call it with `/clear-ui-copy`.
